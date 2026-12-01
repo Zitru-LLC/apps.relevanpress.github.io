@@ -11,11 +11,14 @@ techly-news.html  com.relevanpress.techly
 atomo-news.html   com.relevanpress.atomo
 anynews.html      com.relevanpress.anynews  (unreleased — see below)
 zipzap.html       com.zitru.zipzap
-orbit.html        com.zitru.orbit   (Play internal / iOS not submitted yet)
+orbit.html        com.zitru.orbit
+dobuddies.html    com.zitru.dobuddies
 terms.html        shared, all apps
 privacy.html      shared, all apps
 style.css         one stylesheet; each app page sets --brand / --brand-dark inline
 assets/           icons from the Android flavors, screenshots from the store listings
+                  (Orbit / DoBuddies: shot-*.webp, trailer-*.mp4, og-*.jpg, made from
+                  random_viral_games/ and todo-game/ marketing/out/)
 ```
 
 Preview locally: `python3 -m http.server 8000`
@@ -35,3 +38,4 @@ Preview locally: `python3 -m http.server 8000`
   from one app to all four and re-attributed to Zitru LLC. The "laws of Europe"
   governing-law clause is verbatim from the original and worth a lawyer's look.
 - No `CNAME` is committed — add one if this should serve a custom domain.
+- **Keywords (2026-12-01).** Orbit and DoBuddies copy uses terms from `automated-app-manager/keyword-research/KEYWORDS.md` (App Store competition proxy, not web-search volume), only where they truly describe the app. Orbit: one-thumb, casual arcade, outer space, planet, comet, reflex, daily challenge. DoBuddies: todo list with friends, accountability partner, gamified to do list, habit tracker (with friends), study buddy, chores with roommates or family. Left out on purpose: competitor brand names, off-audience terms (kids, babies, sleep, bible, money goals), health or feature claims the app doesn't make (ADHD, AI, body doubling, virtual pet). No research exists yet for the news apps or ZipZap.
